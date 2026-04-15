@@ -1,0 +1,12 @@
+{
+  "name": "ismayilova-javascript",
+  "version": "1.0.0",
+  "description": "QA Automation Technical Task",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Aysun Ismayilova",
+  "license": "ISC"
+}
